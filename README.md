@@ -31,7 +31,7 @@ El bot opera mediante un sistema de tres hilos concurrentes que se ejecutan en s
 
 3.  **Hilo de Búsquedas Periódicas (`run_periodic_searches`)**: Este hilo gestiona las búsquedas guardadas con `/save`. Se ejecuta cada 5 minutos para actualizar los datos históricos que se usan en los comandos `/stats` y `/export`.
 
-Todo se gestiona a través de una base de datos **SQLite** (`resell_data.db`) que persiste la información de usuarios, alertas, búsquedas y anuncios.
+Todo se gestiona a través de una base de datos **SQLite** que persiste la información de usuarios, alertas, búsquedas y anuncios.
 
 ## Cómo Empezar
 
